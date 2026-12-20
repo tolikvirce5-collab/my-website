@@ -1,0 +1,8 @@
+@keyframes moveMars {
+    0% { transform: translateX(0px);}
+    50% { transform: translateX(25px);}
+    100% { transform: translateX(0px);}}
+
+    .anim-mars {
+    display: inline-block;
+    animation: moveMars 2s infinite ease-in-out;}
